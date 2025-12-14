@@ -1,0 +1,16 @@
+﻿bin/
+obj/
+*.exe
+*.dll
+*.pdb
+*.user
+*.suo
+*.vs/
+*.nupkg
+packages/
+.vscode/
+*.tmp
+*.log
+*.bak
+.DS_Store
+Thumbs.db
