@@ -1,1 +1,12 @@
-# TelegramUrlWatcher
+# Telegram URL Watcher (Console)
+---
+- Приложение которая следит за URL через телеграм-бота
+- Вы просто вводите токен бота при запуске, а в телеграм пишете ссылку — бот присылает уведомления
+---
+- An application that monitors URLs through a telegram bot
+- You just enter the bot's token at launch, and write a link in telegram — the bot sends notifications.
+---
+- Подробнее в папке TelegramURLWatcher
+---
+- For more information, see the TelegramURLWatcher folder
+---
